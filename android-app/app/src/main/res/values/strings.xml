@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Driver Helper</string>
+    <string name="permissions_placeholder">Разрешения: проверка…</string>
+    <string name="connection_placeholder">BLE: ожидание</string>
+    <string name="preferred_device_placeholder">Сохранённый Dial: не выбран</string>
+    <string name="location_placeholder">GPS: ожидание первой точки</string>
+    <string name="speed_placeholder">Скорость: — км/ч</string>
+    <string name="status_placeholder">Статус: ожидание</string>
+    <string name="request_permissions">Выдать разрешения</string>
+    <string name="start_service">Запустить сервис</string>
+    <string name="stop_service">Остановить сервис</string>
+    <string name="device_list_title">Найденные устройства Dial</string>
+    <string name="preferred_device_label">Сохранённый Dial</string>
+    <string name="permissions_label">Разрешения</string>
+    <string name="permissions_granted">все выданы</string>
+    <string name="permissions_need_background">нужен доступ к геолокации в фоне</string>
+    <string name="permissions_missing">не все выданы</string>
+    <string name="connection_label">BLE</string>
+    <string name="connection_idle">ожидание</string>
+    <string name="connection_scanning">сканирование</string>
+    <string name="connection_connecting">подключение</string>
+    <string name="connection_connected">подключено</string>
+    <string name="connection_error">ошибка</string>
+    <string name="none">не выбран</string>
+    <string name="speed_value_template">Скорость: %1$s км/ч</string>
+    <string name="status_ready">Приложение готово к работе.</string>
+    <string name="notification_title">Driver Helper GPS</string>
+    <string name="notification_waiting">Ожидание GPS и Dial</string>
+    <string name="notification_speed_template">Текущая скорость %1$s км/ч</string>
+    <string name="notification_channel_name">GPS transfer</string>
+    <string name="permission_location_missing">Не хватает фонового доступа к геолокации</string>
+</resources>

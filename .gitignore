@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
+
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/dist/
+android-app/local.properties
+
+dial-firmware/.pio/
+dial-firmware/dist/
+
+*.log
